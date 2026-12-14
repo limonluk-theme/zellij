@@ -1,0 +1,120 @@
+themes {
+  limonluk-sabah {
+    text_unselected {
+      base 77 71 110
+      background 244 237 232
+      emphasis_0 70 122 72
+      emphasis_1 35 122 127
+      emphasis_2 71 112 165
+      emphasis_3 145 92 148
+    }
+    text_selected {
+      base 77 71 110
+      background 232 219 209
+      emphasis_0 70 122 72
+      emphasis_1 35 122 127
+      emphasis_2 71 112 165
+      emphasis_3 145 92 148
+    }
+    ribbon_selected {
+      base 244 237 232
+      background 70 122 72
+      emphasis_0 138 107 3
+      emphasis_1 70 122 72
+      emphasis_2 145 92 148
+      emphasis_3 35 122 127
+    }
+    ribbon_unselected {
+      base 250 244 237
+      background 77 71 110
+      emphasis_0 138 107 3
+      emphasis_1 70 122 72
+      emphasis_2 145 92 148
+      emphasis_3 35 122 127
+    }
+    table_title {
+      base 71 112 165
+      background 0 0 0
+      emphasis_0 70 122 72
+      emphasis_1 35 122 127
+      emphasis_2 71 112 165
+      emphasis_3 145 92 148
+    }
+    table_cell_selected {
+      base 77 71 110
+      background 232 219 209
+      emphasis_0 70 122 72
+      emphasis_1 35 122 127
+      emphasis_2 71 112 165
+      emphasis_3 145 92 148
+    }
+    table_cell_unselected {
+      base 77 71 110
+      background 244 237 232
+      emphasis_0 70 122 72
+      emphasis_1 35 122 127
+      emphasis_2 71 112 165
+      emphasis_3 145 92 148
+    }
+    list_selected {
+      base 77 71 110
+      background 232 219 209
+      emphasis_0 70 122 72
+      emphasis_1 35 122 127
+      emphasis_2 71 112 165
+      emphasis_3 145 92 148
+    }
+    list_unselected {
+      base 77 71 110
+      background 244 237 232
+      emphasis_0 70 122 72
+      emphasis_1 35 122 127
+      emphasis_2 71 112 165
+      emphasis_3 145 92 148
+    }
+    frame_selected {
+      base 70 122 72
+      background 0 0 0
+      emphasis_0 70 122 72
+      emphasis_1 35 122 127
+      emphasis_2 145 92 148
+      emphasis_3 0 0 0
+    }
+    frame_highlight {
+      base 138 107 3
+      background 0 0 0
+      emphasis_0 138 107 3
+      emphasis_1 138 107 3
+      emphasis_2 138 107 3
+      emphasis_3 138 107 3
+    }
+    exit_code_success {
+      base 70 122 72
+      background 0 0 0
+      emphasis_0 35 122 127
+      emphasis_1 244 237 232
+      emphasis_2 145 92 148
+      emphasis_3 70 122 72
+    }
+    exit_code_error {
+      base 170 86 90
+      background 0 0 0
+      emphasis_0 138 107 3
+      emphasis_1 0 0 0
+      emphasis_2 0 0 0
+      emphasis_3 0 0 0
+    }
+    multiplayer_user_colors {
+      player_1 145 92 148
+      player_2 71 112 165
+      player_3 70 122 72
+      player_4 138 107 3
+      player_5 35 122 127
+      player_6 170 86 90
+      player_7 0 0 0
+      player_8 0 0 0
+      player_9 0 0 0
+      player_10 0 0 0
+    }
+  }
+}

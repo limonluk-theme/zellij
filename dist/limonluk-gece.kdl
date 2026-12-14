@@ -1,0 +1,120 @@
+themes {
+  limonluk-gece {
+    text_unselected {
+      base 224 222 244
+      background 33 32 46
+      emphasis_0 125 189 127
+      emphasis_1 106 201 206
+      emphasis_2 110 161 226
+      emphasis_3 202 138 206
+    }
+    text_selected {
+      base 224 222 244
+      background 64 61 82
+      emphasis_0 125 189 127
+      emphasis_1 106 201 206
+      emphasis_2 110 161 226
+      emphasis_3 202 138 206
+    }
+    ribbon_selected {
+      base 33 32 46
+      background 125 189 127
+      emphasis_0 235 198 105
+      emphasis_1 125 189 127
+      emphasis_2 202 138 206
+      emphasis_3 106 201 206
+    }
+    ribbon_unselected {
+      base 25 23 36
+      background 224 222 244
+      emphasis_0 235 198 105
+      emphasis_1 125 189 127
+      emphasis_2 202 138 206
+      emphasis_3 106 201 206
+    }
+    table_title {
+      base 110 161 226
+      background 0 0 0
+      emphasis_0 125 189 127
+      emphasis_1 106 201 206
+      emphasis_2 110 161 226
+      emphasis_3 202 138 206
+    }
+    table_cell_selected {
+      base 224 222 244
+      background 64 61 82
+      emphasis_0 125 189 127
+      emphasis_1 106 201 206
+      emphasis_2 110 161 226
+      emphasis_3 202 138 206
+    }
+    table_cell_unselected {
+      base 224 222 244
+      background 33 32 46
+      emphasis_0 125 189 127
+      emphasis_1 106 201 206
+      emphasis_2 110 161 226
+      emphasis_3 202 138 206
+    }
+    list_selected {
+      base 224 222 244
+      background 64 61 82
+      emphasis_0 125 189 127
+      emphasis_1 106 201 206
+      emphasis_2 110 161 226
+      emphasis_3 202 138 206
+    }
+    list_unselected {
+      base 224 222 244
+      background 33 32 46
+      emphasis_0 125 189 127
+      emphasis_1 106 201 206
+      emphasis_2 110 161 226
+      emphasis_3 202 138 206
+    }
+    frame_selected {
+      base 125 189 127
+      background 0 0 0
+      emphasis_0 125 189 127
+      emphasis_1 106 201 206
+      emphasis_2 202 138 206
+      emphasis_3 0 0 0
+    }
+    frame_highlight {
+      base 235 198 105
+      background 0 0 0
+      emphasis_0 235 198 105
+      emphasis_1 235 198 105
+      emphasis_2 235 198 105
+      emphasis_3 235 198 105
+    }
+    exit_code_success {
+      base 125 189 127
+      background 0 0 0
+      emphasis_0 106 201 206
+      emphasis_1 33 32 46
+      emphasis_2 202 138 206
+      emphasis_3 125 189 127
+    }
+    exit_code_error {
+      base 232 119 125
+      background 0 0 0
+      emphasis_0 235 198 105
+      emphasis_1 0 0 0
+      emphasis_2 0 0 0
+      emphasis_3 0 0 0
+    }
+    multiplayer_user_colors {
+      player_1 202 138 206
+      player_2 110 161 226
+      player_3 125 189 127
+      player_4 235 198 105
+      player_5 106 201 206
+      player_6 232 119 125
+      player_7 0 0 0
+      player_8 0 0 0
+      player_9 0 0 0
+      player_10 0 0 0
+    }
+  }
+}
